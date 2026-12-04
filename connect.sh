@@ -1,3 +1,4 @@
+# Demande un login et un mot de passe, puis les compare au identifiants de env.sh
 read -p "Votre login : " LOGIN
 read -p "Votre mot de passe : " PASSWORD
 . env.sh
